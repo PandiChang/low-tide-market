@@ -4,8 +4,7 @@
 ![rank](https://make.fun/badge/best-fishing-game-20261213-1200/PandiChang/low-tide-market/rank.svg)
 ![reward](https://make.fun/badge/best-fishing-game-20261213-1200/PandiChang/low-tide-market/reward.svg)
 
-Built for the make.fun bounty **Make the best fishing game**:
-https://make.fun/bounty/best-fishing-game-20261213-1200
+Built for the make.fun bounty [**Make the best fishing game**](https://make.fun/bounty/best-fishing-game-20261213-1200).
 
 Dawn at a seaside market stall. The tide has pulled back into three
 pools — shallows, midwater, and the deep pool — and the stall needs
